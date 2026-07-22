@@ -1,4 +1,4 @@
-### Olá, eu sou [SEU NOME] 👋
+### Olá, eu sou [Leonardo Martins] 👋
 
 Desenvolvo soluções práticas com apoio de Inteligência Artificial — foco em resolver problemas reais de pequenos negócios que ainda dependem de papel, planilha ou WhatsApp pra operar.
 
